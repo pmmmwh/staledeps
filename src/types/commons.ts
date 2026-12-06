@@ -9,7 +9,7 @@ export interface Options {
 
 export interface ManifestData {
   readonly dependencies: string[];
-  readonly name?: string;
+  readonly name?: string | undefined;
 }
 
 export interface ManifestOutputData {
@@ -19,7 +19,7 @@ export interface ManifestOutputData {
     latestVersion: string | null,
     stale: boolean | null,
   ])[];
-  readonly name?: string;
+  readonly name?: string | undefined;
 }
 
 export interface DependencyResult {

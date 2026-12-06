@@ -15,7 +15,7 @@ interface Options {
   depsMaxLength: number;
   path: string;
 
-  name?: string;
+  name?: string | undefined;
 }
 
 export default class UITable {
